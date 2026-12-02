@@ -1,0 +1,17 @@
+System Information Report
+Name: HARSHIT TRIPATHI
+Roll number: 2601010092
+Date: Wed Dec  2 13:43:10 UTC 2026
+
+CPU model: AMD Ryzen 5 7535HS with Radeon Graphics
+CPU cores: 6
+Total memory: 6.4Gi
+Used memory: 550Mi
+
+Top 3 processes by CPU usage:
+    PID COMMAND         %CPU
+      1 systemd          0.1
+     88 systemd-udevd    0.0
+    160 networkd-dispat  0.0
+
+Report generated successfully.
